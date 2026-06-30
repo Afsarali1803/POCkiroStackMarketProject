@@ -1,0 +1,14 @@
+{
+  "scan_id": "e619b217-f137-40a9-84d2-8ee2c8acfe90",
+  "as_of": "2026-07-26",
+  "horizon_days": 30,
+  "config_hash": "sha256:2f99de43afe1c55b",
+  "market_regime": "risk_off",
+  "spy_close": 728.99,
+  "spy_ema21": 739.5827304571786,
+  "universe_size_after_liquidity": 1,
+  "candidates_passing_all_gates": 0,
+  "candidates_returned": 0,
+  "api_calls_used": 3,
+  "results": []
+}

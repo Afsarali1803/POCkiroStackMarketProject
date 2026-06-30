@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "name": "Code Analyzer — Static, Syntax & Bug Check",
+  "description": "Tracks code file creation and triggers a full analysis (static check, syntax check, bug detection) every time 10 code files have been created. Reports any bugs, issues, or warnings found.",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": [
+      "*.py",
+      "*.ts",
+      "*.tsx",
+      "*.js",
+      "*.jsx",
+      "*.java",
+      "*.cs",
+      "*.go",
+      "*.rs",
+      "*.cpp",
+      "*.c",
+      "*.rb",
+      "*.php",
+      "*.swift",
+      "*.kt"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A new code file was just created. Count the total number of code files (*.py, *.ts, *.tsx, *.js, *.jsx, *.java, *.cs, *.go, *.rs, *.cpp, *.c, *.rb, *.php, *.swift, *.kt) currently in the project workspace (excluding node_modules, .git, __pycache__, dist, build folders).\n\nIf the total count is a multiple of 10 (i.e., 10, 20, 30, etc.), perform a comprehensive code analysis across ALL code files in the project:\n\n1. **Static Analysis**: Check for unused variables, unreachable code, improper imports, shadowed variables, and code style violations.\n2. **Syntax Check**: Identify any syntax errors, missing brackets, unclosed strings, malformed expressions, or invalid language constructs.\n3. **Bug Detection**: Look for common bugs such as null/undefined dereferences, off-by-one errors, infinite loops, unhandled exceptions, insecure patterns (e.g., SQL injection risks, hardcoded secrets), incorrect type usage, and logic errors.\n4. **Code Quality**: Flag deeply nested code, overly long functions, duplicate code blocks, and missing error handling.\n\nAfter analysis, produce a clear report grouped by file, listing:\n- 🔴 **Bugs** — actual errors that will cause failures\n- 🟡 **Warnings** — risky patterns or code smells\n- 🟢 **Suggestions** — improvements for quality and maintainability\n\nIf no issues are found, confirm that all files passed the analysis. If the file count is NOT a multiple of 10, do nothing."
+  }
+}

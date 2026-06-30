@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "name": "Update README on Large Code Changes",
+  "description": "When a code file is edited and the change is significant (100+ lines), automatically update the README to reflect the latest changes",
+  "version": "1",
+  "when": {
+    "type": "postToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file was just edited. Check how many lines were added or modified in the most recent file edit. If the total lines changed (added + removed) exceed 100 lines, update the README.md file to reflect the significant changes made — including updated feature descriptions, setup instructions, or any other relevant documentation that should stay in sync with the codebase. If the change is under 100 lines, do nothing."
+  },
+  "workspaceFolderName": "POCkiroStackMarketProject",
+  "shortName": "update-readme-on-large-changes"
+}

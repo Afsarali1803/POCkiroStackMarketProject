@@ -1,0 +1,1279 @@
+{
+  "scan_id": "12b0c426-eda3-4eb2-8570-96a85fa6401d",
+  "as_of": "2026-03-26",
+  "horizon_days": 30,
+  "config_hash": "sha256:2f99de43afe1c55b",
+  "market_regime": "risk_off",
+  "spy_close": 645.09,
+  "spy_ema21": 666.1775074945674,
+  "universe_size_after_liquidity": 48,
+  "candidates_passing_all_gates": 34,
+  "candidates_returned": 9,
+  "api_calls_used": 81,
+  "results": [
+    {
+      "symbol": "COP",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 64.77,
+      "composite_score": 13.34,
+      "stage": 2,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 10,
+      "rs_rank": 97.9,
+      "rmv15": 1.7,
+      "rvol_today": 0.6693428814684156,
+      "atr_14": 3.221671474952415,
+      "extension_severity": 1,
+      "chasing": false,
+      "entry_zone": [
+        133.3832,
+        135.915
+      ],
+      "stop": 128.2058,
+      "risk_pct": 4.79,
+      "target_1": 141.3116,
+      "target_2": 144.6428,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "Stage 2 + Minervini 10/10 + Stine setup + ⚠ RELAXED: Confluence(1/3):Minervini 10/10; Elder GREEN",
+      "failed_reason": "Confluence(1/3):Minervini 10/10; Elder GREEN",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": true,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": true,
+        "H5_earnings_clear": true,
+        "failing_rule": null
+      },
+      "stage2_detail": {
+        "is_stage2": true,
+        "close_gt_sma50_gt_sma200": true,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 1,
+        "chasing": false,
+        "flags": [
+          "above_sma50=19.4%"
+        ]
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 10,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": true,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "GREEN",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 8.11,
+        "structure_subscore": 27.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 10.0,
+        "composite_score": 13.34,
+        "final_score": 64.77,
+        "elder_weekly_points": 100.0
+      }
+    },
+    {
+      "symbol": "XOM",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 62.97,
+      "composite_score": 12.76,
+      "stage": 2,
+      "pattern": {
+        "name": "TightFlag",
+        "confirmed": false,
+        "confidence": 0.509,
+        "pivot": 167.48,
+        "base_height": 6.23,
+        "base_low": 161.25
+      },
+      "strategies_passing": [
+        "stine",
+        "elder_weekly"
+      ],
+      "minervini_pass_count": 10,
+      "rs_rank": 95.8,
+      "rmv15": 10.0,
+      "rvol_today": 0.7631363294282403,
+      "atr_14": 4.023004100789832,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        167.6475,
+        170.8296
+      ],
+      "stop": 161.1925,
+      "risk_pct": 4.75,
+      "target_1": 175.4685,
+      "target_2": 178.5836,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "Stage 2 + TightFlag unconfirmed (conf=0.51) + Minervini 10/10 + Stine setup + Elder weekly GREEN",
+      "failed_reason": null,
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": true,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": true,
+        "H5_earnings_clear": true,
+        "failing_rule": null
+      },
+      "stage2_detail": {
+        "is_stage2": true,
+        "close_gt_sma50_gt_sma200": true,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 10,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": true,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": true,
+        "elder_color": "GREEN",
+        "confluence_count": 2,
+        "confluence_ok": true
+      },
+      "score_breakdown": {
+        "volume_subscore": 6.39,
+        "structure_subscore": 27.0,
+        "pattern_subscore": 5.54,
+        "rs_subscore": 10.0,
+        "composite_score": 12.76,
+        "final_score": 62.97,
+        "elder_weekly_points": 100.0
+      }
+    },
+    {
+      "symbol": "DE",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 55.16,
+      "composite_score": 12.4,
+      "stage": 2,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 9,
+      "rs_rank": 89.6,
+      "rmv15": 8.3,
+      "rvol_today": 1.0964254834363125,
+      "atr_14": 16.517499053982032,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        581.7712,
+        592.8138
+      ],
+      "stop": 554.2575,
+      "risk_pct": 5.62,
+      "target_1": 616.352,
+      "target_2": 630.8818,
+      "position_size_hint_pct_account": 0.0123,
+      "thesis": "Stage 2 + Minervini 9/10 + Stine setup + ⚠ RELAXED: HardFilter:H2_DIST_ABOVE_52W_LOW | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "failed_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": false,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H2_DIST_ABOVE_52W_LOW"
+      },
+      "stage2_detail": {
+        "is_stage2": true,
+        "close_gt_sma50_gt_sma200": true,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 9,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": false,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": true,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "BLUE",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 11.74,
+        "structure_subscore": 19.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 10.0,
+        "composite_score": 12.4,
+        "final_score": 55.16,
+        "elder_weekly_points": 50.0
+      }
+    },
+    {
+      "symbol": "CAT",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 54.26,
+      "composite_score": 11.13,
+      "stage": 0,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 9,
+      "rs_rank": 85.4,
+      "rmv15": 6.7,
+      "rvol_today": 0.8752953811060364,
+      "atr_14": 24.479920011798104,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        703.8932,
+        717.2538
+      ],
+      "stop": 667.3625,
+      "risk_pct": 6.08,
+      "target_1": 745.733,
+      "target_2": 763.3127,
+      "position_size_hint_pct_account": 0.0114,
+      "thesis": "NOT Stage 2 + Minervini 9/10 + Stine setup + ⚠ RELAXED: HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "failed_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": true,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H4_CLOSE_BELOW_SMA50"
+      },
+      "stage2_detail": {
+        "is_stage2": false,
+        "close_gt_sma50_gt_sma200": false,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 9,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": false,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "BLUE",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 8.57,
+        "structure_subscore": 19.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 10.0,
+        "composite_score": 11.13,
+        "final_score": 54.26,
+        "elder_weekly_points": 50.0
+      }
+    },
+    {
+      "symbol": "JNJ",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 53.26,
+      "composite_score": 10.64,
+      "stage": 2,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 10,
+      "rs_rank": 83.3,
+      "rmv15": 23.3,
+      "rvol_today": 0.6290798469305168,
+      "atr_14": 4.181283025827768,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        239.4792,
+        244.0248
+      ],
+      "stop": 233.3894,
+      "risk_pct": 3.46,
+      "target_1": 253.714,
+      "target_2": 259.695,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "Stage 2 + Minervini 10/10 + Stine setup + ⚠ RELAXED: HardFilter:H4_CLOSE_BELOW_SMA50 | Confluence(1/3):Minervini 10/10; Elder BLUE",
+      "failed_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | Confluence(1/3):Minervini 10/10; Elder BLUE",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": true,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H4_CLOSE_BELOW_SMA50"
+      },
+      "stage2_detail": {
+        "is_stage2": true,
+        "close_gt_sma50_gt_sma200": true,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 10,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": true,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "BLUE",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 5.86,
+        "structure_subscore": 21.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 10.0,
+        "composite_score": 10.64,
+        "final_score": 53.26,
+        "elder_weekly_points": 50.0
+      }
+    },
+    {
+      "symbol": "PFE",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 51.67,
+      "composite_score": 12.31,
+      "stage": 0,
+      "pattern": {
+        "name": "Darvas",
+        "confirmed": false,
+        "confidence": 0.4,
+        "pivot": 27.94,
+        "base_height": 1.45,
+        "base_low": 26.49
+      },
+      "strategies_passing": [
+        "stine",
+        "elder_weekly"
+      ],
+      "minervini_pass_count": 9,
+      "rs_rank": 75.0,
+      "rmv15": 50.0,
+      "rvol_today": 0.68450041242606,
+      "atr_14": 0.6252691251184712,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        27.9679,
+        28.4988
+      ],
+      "stop": 26.9828,
+      "risk_pct": 4.43,
+      "target_1": 29.6834,
+      "target_2": 30.4084,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "NOT Stage 2 + Darvas unconfirmed (conf=0.40) + Minervini 9/10 + Stine setup + Elder weekly GREEN + ⚠ RELAXED: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close<1.30×52wLow",
+      "failed_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close<1.30×52wLow",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": false,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": true,
+        "H5_earnings_clear": true,
+        "failing_rule": "H2_DIST_ABOVE_52W_LOW"
+      },
+      "stage2_detail": {
+        "is_stage2": false,
+        "close_gt_sma50_gt_sma200": true,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": false,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 9,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": true,
+          "c7_130pct_above_52w_low": false,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": true,
+        "elder_color": "GREEN",
+        "confluence_count": 2,
+        "confluence_ok": true
+      },
+      "score_breakdown": {
+        "volume_subscore": 6.27,
+        "structure_subscore": 29.0,
+        "pattern_subscore": 2.0,
+        "rs_subscore": 7.0,
+        "composite_score": 12.31,
+        "final_score": 51.67,
+        "elder_weekly_points": 100.0
+      }
+    },
+    {
+      "symbol": "WMT",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 49.15,
+      "composite_score": 10.56,
+      "stage": 0,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 9,
+      "rs_rank": 72.9,
+      "rmv15": 26.7,
+      "rvol_today": 0.7634923234552323,
+      "atr_14": 2.8399674844809355,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        122.3022,
+        124.6236
+      ],
+      "stop": 117.783,
+      "risk_pct": 4.6,
+      "target_1": 129.5719,
+      "target_2": 132.6264,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "NOT Stage 2 + Minervini 9/10 + Stine setup + ⚠ RELAXED: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "failed_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 9/10; Elder BLUE",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": false,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H2_DIST_ABOVE_52W_LOW"
+      },
+      "stage2_detail": {
+        "is_stage2": false,
+        "close_gt_sma50_gt_sma200": false,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 9,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": false,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "BLUE",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 7.89,
+        "structure_subscore": 19.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 7.0,
+        "composite_score": 10.56,
+        "final_score": 49.15,
+        "elder_weekly_points": 50.0
+      }
+    },
+    {
+      "symbol": "COST",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 47.8,
+      "composite_score": 9.79,
+      "stage": 0,
+      "pattern": {
+        "name": "Darvas",
+        "confirmed": false,
+        "confidence": 0.455,
+        "pivot": 1028.44,
+        "base_height": 62.71,
+        "base_low": 965.73
+      },
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 6,
+      "rs_rank": 79.2,
+      "rmv15": 0.0,
+      "rvol_today": 0.8103892387814,
+      "atr_14": 17.890809259021328,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        1029.4684,
+        1049.0088
+      ],
+      "stop": 1003.457,
+      "risk_pct": 3.44,
+      "target_1": 1101.9486,
+      "target_2": 1133.3036,
+      "position_size_hint_pct_account": 0.0138,
+      "thesis": "NOT Stage 2 + Darvas unconfirmed (conf=0.46) + Minervini 6/10 + Stine setup + ⚠ RELAXED: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA200_slope<0%; close<1.30×52wLow | Confluence(1/3):Minervini 6/10; Elder BLUE",
+      "failed_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA200_slope<0%; close<1.30×52wLow | Confluence(1/3):Minervini 6/10; Elder BLUE",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": false,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H2_DIST_ABOVE_52W_LOW"
+      },
+      "stage2_detail": {
+        "is_stage2": false,
+        "close_gt_sma50_gt_sma200": false,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": false,
+        "low52w_mult_ok": false,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 6,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": false,
+          "c4_sma200_rising_21d": false,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": false,
+          "c7_130pct_above_52w_low": false,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": true,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "BLUE",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 7.33,
+        "structure_subscore": 19.0,
+        "pattern_subscore": 2.27,
+        "rs_subscore": 7.0,
+        "composite_score": 9.79,
+        "final_score": 47.8,
+        "elder_weekly_points": 50.0
+      }
+    },
+    {
+      "symbol": "RTX",
+      "sector": "Unknown",
+      "signal": "WATCH",
+      "final_score": 42.7,
+      "composite_score": 9.72,
+      "stage": 0,
+      "pattern": null,
+      "strategies_passing": [
+        "stine"
+      ],
+      "minervini_pass_count": 8,
+      "rs_rank": 68.8,
+      "rmv15": 16.7,
+      "rvol_today": 0.7704256854165544,
+      "atr_14": 5.073772367665246,
+      "extension_severity": 0,
+      "chasing": false,
+      "entry_zone": [
+        193.0428,
+        196.707
+      ],
+      "stop": 184.7274,
+      "risk_pct": 5.21,
+      "target_1": 204.5174,
+      "target_2": 209.3387,
+      "position_size_hint_pct_account": 0.0133,
+      "thesis": "NOT Stage 2 + Minervini 8/10 + Stine setup + ⚠ RELAXED: HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 8/10; Elder RED",
+      "failed_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 8/10; Elder RED",
+      "hard_filters": {
+        "H1_above_sma200": true,
+        "H2_dist_above_52w_low": true,
+        "H3_dist_below_52w_high": true,
+        "H4_no_close_below_sma50_last5": false,
+        "H5_earnings_clear": true,
+        "failing_rule": "H4_CLOSE_BELOW_SMA50"
+      },
+      "stage2_detail": {
+        "is_stage2": false,
+        "close_gt_sma50_gt_sma200": false,
+        "sma50_slope_ok": true,
+        "sma200_slope_ok": true,
+        "low52w_mult_ok": true,
+        "high52w_mult_ok": true
+      },
+      "extension_detail": {
+        "severity": 0,
+        "chasing": false,
+        "flags": []
+      },
+      "strategy_detail": {
+        "minervini_pass": false,
+        "minervini_pass_count": 8,
+        "minervini_checks": {
+          "c1_close_gt_sma150": true,
+          "c2_close_gt_sma200": true,
+          "c3_sma150_gt_sma200": true,
+          "c4_sma200_rising_21d": true,
+          "c5_sma50_gt_sma150_200": true,
+          "c6_close_gt_sma50": false,
+          "c7_130pct_above_52w_low": true,
+          "c8_75pct_of_52w_high": true,
+          "c9_rs_rank_ge_70": false,
+          "c10_eps_growth": true
+        },
+        "stine_pass": true,
+        "elder_pass": false,
+        "elder_color": "RED",
+        "confluence_count": 1,
+        "confluence_ok": false
+      },
+      "score_breakdown": {
+        "volume_subscore": 6.54,
+        "structure_subscore": 19.0,
+        "pattern_subscore": 5.0,
+        "rs_subscore": 4.0,
+        "composite_score": 9.72,
+        "final_score": 42.7,
+        "elder_weekly_points": 0.0
+      }
+    }
+  ],
+  "failed_tickers": [
+    {
+      "symbol": "AAPL",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder BLUE",
+      "composite_score": 10.4,
+      "final_score": 41.04,
+      "minervini_pass_count": 7,
+      "elder_color": "BLUE",
+      "rs_rank": 54.2,
+      "stine_pass": false,
+      "volume_subscore": 9.74
+    },
+    {
+      "symbol": "MSFT",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "composite_score": 6.35,
+      "final_score": 18.22,
+      "minervini_pass_count": 1,
+      "elder_color": "RED",
+      "rs_rank": 6.2,
+      "stine_pass": false,
+      "volume_subscore": 11.12
+    },
+    {
+      "symbol": "NVDA",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "composite_score": 6.16,
+      "final_score": 29.54,
+      "minervini_pass_count": 6,
+      "elder_color": "RED",
+      "rs_rank": 43.8,
+      "stine_pass": false,
+      "volume_subscore": 7.66
+    },
+    {
+      "symbol": "AMZN",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "composite_score": 7.41,
+      "final_score": 30.27,
+      "minervini_pass_count": 4,
+      "elder_color": "BLUE",
+      "rs_rank": 35.4,
+      "stine_pass": false,
+      "volume_subscore": 10.77
+    },
+    {
+      "symbol": "GOOGL",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder RED",
+      "composite_score": 10.53,
+      "final_score": 23.21,
+      "minervini_pass_count": 7,
+      "elder_color": "RED",
+      "rs_rank": 33.3,
+      "stine_pass": false,
+      "volume_subscore": 12.57
+    },
+    {
+      "symbol": "META",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "composite_score": 7.8,
+      "final_score": 11.06,
+      "minervini_pass_count": 1,
+      "elder_color": "RED",
+      "rs_rank": 14.6,
+      "stine_pass": false,
+      "volume_subscore": 16.26
+    },
+    {
+      "symbol": "AMD",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H4_CLOSE_BELOW_SMA50 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder BLUE",
+      "composite_score": 11.8,
+      "final_score": 37.97,
+      "minervini_pass_count": 7,
+      "elder_color": "BLUE",
+      "rs_rank": 58.3,
+      "stine_pass": false,
+      "volume_subscore": 13.25
+    },
+    {
+      "symbol": "NFLX",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(1/3):Minervini 2/10; Stine fail",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(1/3):Minervini 2/10; Stine fail",
+      "composite_score": 7.61,
+      "final_score": 35.55,
+      "minervini_pass_count": 2,
+      "elder_color": "GREEN",
+      "rs_rank": 66.7,
+      "stine_pass": false,
+      "volume_subscore": 8.77
+    },
+    {
+      "symbol": "PLTR",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<0.75×52wHigh | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<0.75×52wHigh | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "composite_score": 7.14,
+      "final_score": 22.61,
+      "minervini_pass_count": 4,
+      "elder_color": "BLUE",
+      "rs_rank": 8.3,
+      "stine_pass": false,
+      "volume_subscore": 8.61
+    },
+    {
+      "symbol": "BAC",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder BLUE",
+      "composite_score": 5.46,
+      "final_score": 30.86,
+      "minervini_pass_count": 5,
+      "elder_color": "BLUE",
+      "rs_rank": 22.9,
+      "stine_pass": false,
+      "volume_subscore": 5.91
+    },
+    {
+      "symbol": "TSLA",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "composite_score": 5.37,
+      "final_score": 21.46,
+      "minervini_pass_count": 5,
+      "elder_color": "RED",
+      "rs_rank": 10.4,
+      "stine_pass": false,
+      "volume_subscore": 7.18
+    },
+    {
+      "symbol": "JPM",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 37.5,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "AVGO",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 31.2,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "CRM",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 2.1,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "MA",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 27.1,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "C",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 56.2,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "V",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 25.0,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "ORCL",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 4.2,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "GS",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 50.0,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "MS",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 47.9,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "HD",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow | Confluence(0/3):Minervini 3/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow | Confluence(0/3):Minervini 3/10; Stine fail; Elder RED",
+      "composite_score": 4.88,
+      "final_score": 18.02,
+      "minervini_pass_count": 3,
+      "elder_color": "RED",
+      "rs_rank": 60.4,
+      "stine_pass": false,
+      "volume_subscore": 6.44
+    },
+    {
+      "symbol": "MCD",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; close<1.30×52wLow | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; close<1.30×52wLow | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "composite_score": 10.27,
+      "final_score": 27.55,
+      "minervini_pass_count": 6,
+      "elder_color": "RED",
+      "rs_rank": 64.6,
+      "stine_pass": false,
+      "volume_subscore": 7.92
+    },
+    {
+      "symbol": "NKE",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "composite_score": 4.77,
+      "final_score": 22.78,
+      "minervini_pass_count": 1,
+      "elder_color": "RED",
+      "rs_rank": 45.8,
+      "stine_pass": false,
+      "volume_subscore": 7.17
+    },
+    {
+      "symbol": "LOW",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "composite_score": 6.13,
+      "final_score": 24.57,
+      "minervini_pass_count": 5,
+      "elder_color": "RED",
+      "rs_rank": 62.5,
+      "stine_pass": false,
+      "volume_subscore": 6.58
+    },
+    {
+      "symbol": "LLY",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 7/10; Stine fail; Elder RED",
+      "composite_score": 8.67,
+      "final_score": 30.29,
+      "minervini_pass_count": 7,
+      "elder_color": "RED",
+      "rs_rank": 18.8,
+      "stine_pass": false,
+      "volume_subscore": 7.93
+    },
+    {
+      "symbol": "UNH",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 2/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 2/10; Stine fail; Elder RED",
+      "composite_score": 4.4,
+      "final_score": 20.76,
+      "minervini_pass_count": 2,
+      "elder_color": "RED",
+      "rs_rank": 16.7,
+      "stine_pass": false,
+      "volume_subscore": 6.24
+    },
+    {
+      "symbol": "SLB",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H4_CLOSE_BELOW_SMA50 | TradeGeometry:RISK_TOO_WIDE",
+      "detail": "Failed relaxed_pass: HardFilter:H4_CLOSE_BELOW_SMA50 | TradeGeometry:RISK_TOO_WIDE",
+      "composite_score": 9.32,
+      "final_score": 28.229999999999997,
+      "minervini_pass_count": 10,
+      "elder_color": "GREEN",
+      "rs_rank": 91.7,
+      "stine_pass": true,
+      "volume_subscore": 6.85
+    },
+    {
+      "symbol": "TMO",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<1.30×52wLow | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE",
+      "composite_score": 5.51,
+      "final_score": 18.82,
+      "minervini_pass_count": 4,
+      "elder_color": "BLUE",
+      "rs_rank": 20.8,
+      "stine_pass": false,
+      "volume_subscore": 6.02
+    },
+    {
+      "symbol": "SBUX",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; close<1.30×52wLow | Confluence(1/3):Minervini 7/10; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200; close<1.30×52wLow | Confluence(1/3):Minervini 7/10; Elder RED",
+      "composite_score": 9.96,
+      "final_score": 31.6,
+      "minervini_pass_count": 7,
+      "elder_color": "RED",
+      "rs_rank": 70.8,
+      "stine_pass": true,
+      "volume_subscore": 6.39
+    },
+    {
+      "symbol": "ISRG",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 12.5,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "CVX",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 93.8,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "TGT",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 87.5,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "MRK",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 77.1,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "ABBV",
+      "rejection_stage": "error",
+      "rejection_reason": "rate limited",
+      "detail": "Failed Processing Error: rate limited",
+      "composite_score": null,
+      "final_score": null,
+      "minervini_pass_count": null,
+      "elder_color": null,
+      "rs_rank": 52.1,
+      "stine_pass": null,
+      "volume_subscore": null
+    },
+    {
+      "symbol": "GE",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 6/10; Stine fail; Elder RED",
+      "composite_score": 6.53,
+      "final_score": 25.62,
+      "minervini_pass_count": 6,
+      "elder_color": "RED",
+      "rs_rank": 41.7,
+      "stine_pass": false,
+      "volume_subscore": 8.58
+    },
+    {
+      "symbol": "HON",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 8/10; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H2_DIST_ABOVE_52W_LOW | Stage2:close≤SMA50 or SMA50≤SMA200 | Confluence(1/3):Minervini 8/10; Elder RED",
+      "composite_score": 11.08,
+      "final_score": 41.87,
+      "minervini_pass_count": 8,
+      "elder_color": "RED",
+      "rs_rank": 81.2,
+      "stine_pass": true,
+      "volume_subscore": 8.45
+    },
+    {
+      "symbol": "BA",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3% | Confluence(0/3):Minervini 5/10; Stine fail; Elder RED",
+      "composite_score": 5.99,
+      "final_score": 18.59,
+      "minervini_pass_count": 5,
+      "elder_color": "RED",
+      "rs_rank": 39.6,
+      "stine_pass": false,
+      "volume_subscore": 8.73
+    },
+    {
+      "symbol": "UBER",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; SMA200_slope<0%; close<1.30×52wLow; close<0.75×52wHigh | Confluence(0/3):Minervini 1/10; Stine fail; Elder RED",
+      "composite_score": 6.03,
+      "final_score": 8.79,
+      "minervini_pass_count": 1,
+      "elder_color": "RED",
+      "rs_rank": 29.2,
+      "stine_pass": false,
+      "volume_subscore": 8.83
+    },
+    {
+      "symbol": "SHOP",
+      "rejection_stage": "relaxed_pass",
+      "rejection_reason": "HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<0.75×52wHigh | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE | TradeGeometry:RISK_TOO_WIDE",
+      "detail": "Failed relaxed_pass: HardFilter:H1_CLOSE_BELOW_SMA200 | Stage2:close≤SMA50 or SMA50≤SMA200; SMA50_slope<0.3%; close<0.75×52wHigh | Confluence(0/3):Minervini 4/10; Stine fail; Elder BLUE | TradeGeometry:RISK_TOO_WIDE",
+      "composite_score": 7.11,
+      "final_score": 26.84,
+      "minervini_pass_count": 4,
+      "elder_color": "BLUE",
+      "rs_rank": 0.0,
+      "stine_pass": false,
+      "volume_subscore": 11.53
+    }
+  ],
+  "debug_traces": null
+}

@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "name": "Update Steering Files on Large Code Changes",
+  "description": "When a code file is edited with significant changes (100+ lines), automatically update the relevant steering files in .kiro/steering/ to keep project documentation in sync",
+  "version": "1",
+  "when": {
+    "type": "postToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file was just edited. Check how many lines were added or modified in the most recent file edit. If the total lines changed (added + removed) exceed 100 lines, review the changes and update the relevant steering files located in .kiro/steering/:\n- Update **tech.md** if the tech stack, dependencies, frameworks, build commands, or conventions changed\n- Update **structure.md** if new folders, modules, or significant structural changes were introduced\n- Update **product.md** if the feature scope, business logic, domain rules, or product purpose evolved\n\nOnly update the steering files that are actually affected by the changes. If the change is under 100 lines, do nothing."
+  },
+  "workspaceFolderName": "POCkiroStackMarketProject",
+  "shortName": "update-steering-on-large-changes"
+}
